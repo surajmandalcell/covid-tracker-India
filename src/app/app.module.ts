@@ -24,7 +24,6 @@ import { AwarnessComponent } from './awarness/awarness.component';
 import { HeaderComponent } from './header/header.component';
 import { HomeComponent } from './home/home.component';
 import { NavComponent } from './nav/nav.component';
-import { NewsComponent } from './news/news.component';
 import { StatsComponent } from './stats/stats.component';
 
 @NgModule({
@@ -34,7 +33,6 @@ import { StatsComponent } from './stats/stats.component';
     NavComponent,
     HeaderComponent,
     AboutComponent,
-    NewsComponent,
     AwarnessComponent,
     StatsComponent,
   ],

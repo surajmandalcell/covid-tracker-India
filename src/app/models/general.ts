@@ -5,14 +5,6 @@ export interface StateTable {
   deaths: number;
 }
 
-export interface news {
-  title: string;
-  imageUrl: string;
-  date: any;
-  url: string;
-  discription: string;
-}
-
 export interface contacts {
   loc: string;
   number: string;

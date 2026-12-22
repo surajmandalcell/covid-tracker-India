@@ -1,4 +1,4 @@
-import { news, contacts, countries } from './../models/general';
+import { contacts, countries } from './../models/general';
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { StateTable } from '../models/general';
@@ -8,9 +8,6 @@ import { Global } from '../models/fetchTypes';
   providedIn: 'root',
 })
 export class DatastoreService {
-  // News
-  News: news;
-
   // Contacts
   Contacts: contacts[];
   contactColumns: string[] = ['loc', 'number'];
@@ -60,7 +57,6 @@ export class DatastoreService {
   // Api links
   api = {
     rootnet: 'https://api.rootnet.in',
-    smartable: 'https://api.smartable.ai',
     lmaoninja: 'https://corona.lmao.ninja',
     covid19api: 'https://api.covid19api.com',
     thevirustracker: 'https://thevirustracker.com',
@@ -69,8 +65,6 @@ export class DatastoreService {
   params = {
     // Global
     global: '/world/total',
-    // Smartable
-    news: '/coronavirus/news/IN',
     // lmaoninja
     countries: '/v2/countries',
     // rootnet
@@ -135,20 +129,6 @@ export class DatastoreService {
           deaths: this.stateDataTotal.deaths,
         };
         this.stateData.push(total);
-      });
-  }
-
-  async getNews() {
-    this.httpClient
-      .get(this.api.smartable + this.params.news, {
-        headers: { 'Subscription-Key': '8eb78bdc407945baa9f264db6c2afc2a' },
-      })
-      .subscribe((res: any) => {
-        console.log(res);
-        this.News = res.news.filter((x: any) => {
-          return !['washingtonpost.com', 'bbc.com'].includes(x.provider.domain);
-        });
-        console.log(this.News);
       });
   }
 

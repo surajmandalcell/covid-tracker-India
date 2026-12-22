@@ -15,10 +15,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://covid-19-india.netlify.com/news</loc>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://covid-19-india.netlify.com/about</loc>
     <priority>0.5</priority>
   </url>

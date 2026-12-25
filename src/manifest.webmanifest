@@ -10,7 +10,7 @@
   "icons": [
     {
       "src": "assets/icons/maskable_icon.png",
-      "sizes": "196x196",
+      "sizes": "211x211",
       "type": "image/png",
       "purpose": "any maskable"
     },

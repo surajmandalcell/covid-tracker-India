@@ -1,0 +1,36 @@
+# Covid 19 Tracker For India
+
+> A web app that shows historical COVID-19 totals for India, by state, along with figures by country and general prevention information. It is not a source of current case counts.
+
+The app is built with Angular 9 and can be installed as a progressive web app. It needs JavaScript and loads its figures from third-party APIs in the browser. It was made by Suraj Mandal.
+
+## Pages
+
+- [Home](https://covid.surajmandal.in/): India totals (confirmed, active, recovered, deaths), global totals, and a table by Indian state
+- [Stats](https://covid.surajmandal.in/stats): a chart of mortality rate by age, built from fixed values in the app, and searchable figures by country
+- [Awareness](https://covid.surajmandal.in/awareness): a COVID-19 summary, prevention steps, symptoms and Indian helpline contacts
+- [About](https://covid.surajmandal.in/about): the author and profile links
+
+## Data sources and their age
+
+Checked in December 2026:
+
+- India totals come from api.rootnet.in, which republishes crowdsourced covid19india.org data. The API marks this data as last refreshed on 23 July 2021.
+- The table by state comes from api.rootnet.in. The API marks this data as last updated on 14 May 2022.
+- Regional helpline numbers come from api.rootnet.in. The API marks this list as last updated on 22 March 2020, so confirm any number before using it.
+- Global totals were requested from api.covid19api.com, which no longer resolves. The global card therefore has no working source.
+- Figures by country come from corona.lmao.ninja, which redirects to disease.sh. They are cumulative totals and should not be read as current counts.
+
+For current health guidance, use the World Health Organization or the Ministry of Health and Family Welfare, Government of India.
+
+## Run it locally
+
+The project has a yarn.lock file and these package.json scripts. Angular 9 needs an older Node.js release, such as Node.js 14.
+
+- `yarn install`: install dependencies
+- `yarn start`: start the development server (`ng serve`)
+- `yarn build`: create a production build in `dist/` (`ng build --prod`)
+
+## Source code
+
+- [GitHub repository](https://github.com/surajmandalcell/covid-tracker-India)

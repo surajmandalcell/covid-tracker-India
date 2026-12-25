@@ -19,7 +19,7 @@ Checked in December 2026:
 - The table by state comes from api.rootnet.in. The API marks this data as last updated on 14 May 2022.
 - Regional helpline numbers come from api.rootnet.in. The API marks this list as last updated on 22 March 2020, so confirm any number before using it.
 - Global totals were requested from api.covid19api.com, which no longer resolves. The global card therefore has no working source.
-- Figures by country come from corona.lmao.ninja, which redirects to disease.sh. They are cumulative totals and should not be read as current counts.
+- Figures by country come from corona.lmao.ninja, which redirects to disease.sh. Confirmed, recovered and deaths are cumulative totals, and active is a count at one point in time. Do not read any of them as current counts.
 
 For current health guidance, use the World Health Organization or the Ministry of Health and Family Welfare, Government of India.
 

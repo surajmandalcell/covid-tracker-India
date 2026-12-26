@@ -6,12 +6,15 @@
     "start": "ng serve",
     "startb": "serve dist",
     "startp": "ng serve --prod",
-    "build": "ng build --prod",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider ng build --prod",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
   },
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "@angular/animations": "~9.1.0",
     "@angular/cdk": "^9.2.0",

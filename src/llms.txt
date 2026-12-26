@@ -25,7 +25,7 @@ For current health guidance, use the World Health Organization or the Ministry o
 
 ## Run it locally
 
-The project has a yarn.lock file and these package.json scripts. Angular 9 needs an older Node.js release, such as Node.js 14.
+The project has a yarn.lock file and these package.json scripts. Use Node.js 22.
 
 - `yarn install`: install dependencies
 - `yarn start`: start the development server (`ng serve`)

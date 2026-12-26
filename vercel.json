@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "timeout 15m yarn build",
+  "outputDirectory": "dist"
+}
